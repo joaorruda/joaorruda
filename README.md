@@ -1,22 +1,22 @@
-<img src="banner.svg" alt="João Vinicius — Machine Learning and Data" width="100%">
+<img src="banner.svg" alt="João Vinicius — Machine Learning e Dados" width="100%">
 
-<p align="right"><strong>English</strong> · <a href="README.pt-BR.md">Português</a></p>
+<p align="right"><a href="README.en.md">English</a> · <strong>Português</strong></p>
 
-Hi, I'm João Vinicius. I study machine learning and data, building projects that take models from experiment to something people can use.
+Olá, sou o João Vinicius. Estudo machine learning e dados, criando projetos que levam modelos do experimento a algo que as pessoas possam usar.
 
-My work so far covers credit card fraud detection on imbalanced data, a study-roadmap chatbot running on a local LLM, and exercises in computer architecture.
+Já trabalhei com detecção de fraude em cartão de crédito com dados desbalanceados, um chatbot de roteiros de estudo rodando em um LLM local e exercícios de arquitetura de computadores.
 
-My latest project is Visual Assistant, a web app prototype that describes what a camera sees in Portuguese and reads it aloud for people with visual impairments.
+Meu projeto mais recente é o Visual Assistant, um protótipo web que descreve em português o que a câmera vê e lê em voz alta, para pessoas com deficiência visual.
 
 ### Tools
 
-| Area | Technologies |
+| Área | Tecnologias |
 | --- | --- |
-| Languages | Python |
+| Linguagens | Python |
 | Machine learning | scikit-learn · XGBoost · imbalanced-learn · PyTorch · Transformers |
-| Data | pandas · NumPy · Matplotlib |
-| Apps & APIs | FastAPI · Streamlit · Ollama |
-| Tooling | Git · GitHub |
+| Dados | pandas · NumPy · Matplotlib |
+| Apps e APIs | FastAPI · Streamlit · Ollama |
+| Ferramentas | Git · GitHub |
 
 ### Selected work
 
@@ -24,28 +24,28 @@ My latest project is Visual Assistant, a web app prototype that describes what a
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/joaorruda/Descriptor"><strong>Visual Assistant</strong></a><br>
-Describes webcam images in Portuguese and reads them aloud.<br>
-A team prototype for an Artificial Intelligence course.<br><br>
+Descreve imagens da webcam em português e as lê em voz alta.<br>
+Protótipo em equipe para a disciplina de Inteligência Artificial.<br><br>
 <code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>Qwen2-VL</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/joaorruda/Study_ML"><strong>Credit Card Fraud Detection</strong></a><br>
-Compares models for spotting rare fraudulent transactions.<br>
-Handles class imbalance with SMOTE, avoiding data leakage.<br><br>
+<a href="https://github.com/joaorruda/Study_ML"><strong>Detecção de Fraude em Cartões</strong></a><br>
+Compara modelos para identificar transações fraudulentas raras.<br>
+Trata o desbalanceamento com SMOTE, sem vazamento de dados.<br><br>
 <code>scikit-learn</code> <code>XGBoost</code> <code>pandas</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/joaorruda/dio-lab-bia-do-futuro"><strong>DataGuide</strong></a><br>
-A chat agent that builds study roadmaps for data careers.<br>
-Built for DIO's BIA do Futuro lab with a local LLM.<br><br>
+Agente de conversa que monta roteiros para carreiras em dados.<br>
+Feito no laboratório BIA do Futuro, da DIO, com LLM local.<br><br>
 <code>Python</code> <code>Streamlit</code> <code>Ollama</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/joaorruda/simulador_cache"><strong>Cache Memory Simulator</strong></a><br>
-A visual simulator for studying cache replacement policies.<br>
-A collaborative fork where I added the Pseudo-LRU policy.<br><br>
+<a href="https://github.com/joaorruda/simulador_cache"><strong>Simulador de Memória Cache</strong></a><br>
+Simulador visual para estudar políticas de substituição de cache.<br>
+Fork colaborativo no qual adicionei a política Pseudo-LRU.<br><br>
 <code>Python</code> <code>Dear PyGui</code> <code>NumPy</code>
 </td>
 </tr>
