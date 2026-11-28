@@ -2,9 +2,7 @@
 
 <p align="right"><a href="README.en.md">English</a> · <strong>Português</strong></p>
 
-Olá, sou o João Vinicius. Estudo machine learning e dados, criando projetos que levam modelos do experimento a algo que as pessoas possam usar.
-
-Já trabalhei com detecção de fraude em cartão de crédito com dados desbalanceados, um chatbot de roteiros de estudo rodando em um LLM local e exercícios de arquitetura de computadores.
+Olá, meu nome é João Vinicius. Estudo machine learning e dados, criando projetos que levam modelos do experimento a algo que as pessoas possam usar.
 
 Meu projeto mais recente é o Visual Assistant, um protótipo web que descreve em português o que a câmera vê e lê em voz alta, para pessoas com deficiência visual.
 
