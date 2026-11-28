@@ -4,8 +4,6 @@
 
 Hi, I'm João Vinicius. I study machine learning and data, building projects that take models from experiment to something people can use.
 
-My work so far covers credit card fraud detection on imbalanced data, a study-roadmap chatbot running on a local LLM, and exercises in computer architecture.
-
 My latest project is Visual Assistant, a web app prototype that describes what a camera sees in Portuguese and reads it aloud for people with visual impairments.
 
 ### Tools
